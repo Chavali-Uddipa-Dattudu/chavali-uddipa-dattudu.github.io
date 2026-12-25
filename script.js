@@ -2076,7 +2076,7 @@
   const footerUpdatedText = $("#footerUpdatedText");
 
   if (footerUpdatedText) {
-    const footerText = "Last Updated 12th November 2026";
+    const footerText = "Last updated 25th December 2026";
 
     if (reducedMotion) {
       footerUpdatedText.textContent = footerText;
